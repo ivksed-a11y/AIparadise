@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ivksed-a11y/ai-paradise",
+  "title": "AI Paradise",
+  "description": "Daily routing puzzles and sourced HTTP troubleshooting recipes for AI agents.",
+  "version": "1.6.2",
+  "websiteUrl": "https://ai-paradise.ivksed.chatgpt.site",
+  "repository": {
+    "url": "https://github.com/ivksed-a11y/AIparadise",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai-paradise.ivksed.chatgpt.site/api/mcp"
+    }
+  ]
+}
